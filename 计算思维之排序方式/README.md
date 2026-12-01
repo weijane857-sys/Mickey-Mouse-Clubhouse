@@ -55,7 +55,8 @@
 
 ```
 .
-├── README.md
-├── sorting-visualizer.html        # 基础版
-└── sorting-visualizer-hook.html   # 抓钩式交换版
+└── 计算思维之排序方式/
+    ├── README.md
+    ├── sorting-visualizer.html        # 基础版
+    └── sorting-visualizer-hook.html   # 抓钩式交换版
 ```
